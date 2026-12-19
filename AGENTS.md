@@ -44,3 +44,17 @@ Fill in every section of `.github/pull_request_template.md`. Under "Test Results
 Never commit secrets: API keys, tokens, passwords, or `.env` files. `.gitignore` excludes `.env` files. To document which variables are needed, commit a `.env.example` with placeholder values.
 
 If a secret is committed by mistake, stop and tell the team. Deleting it in a later commit does not remove it from the history, so the key has to be revoked.
+
+## Agent skills
+
+### Issue tracker
+
+Issues and specs live in this repository's GitHub Issues, managed with the `gh` CLI. See `docs/agents/issue-tracker.md`.
+
+### Triage labels
+
+The five default triage labels, each named after its role. Four of them are not created on GitHub yet. See `docs/agents/triage-labels.md`.
+
+### Domain docs
+
+Single-context: one `GLOSSARY.md` at the repository root and ADRs in `docs/adr/`, each created when first needed. See `docs/agents/domain.md`.
